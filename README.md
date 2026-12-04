@@ -6,38 +6,38 @@
 
 ---
 
-## 🧑‍💻 About Me
+##  About Me
 
 I'm a passionate **Full Stack Developer** and **Embedded Systems Developer** with a keen interest in the embedded side and building scalable web applications. I love transforming complex problems into elegant and efficient solutions.
 
 When I'm not coding, you can find me:
-- 🎬 Watching films in cinemas
-- 👨‍🍳 Experimenting with new recipes
-- 🎮 Playing computer games
+-  Watching films in cinemas
+-  Experimenting with new recipes
+-  Playing computer games
 
 ---
 
-## 🛠️ My Skills & Technologies
+##  My Skills & Technologies
 
 <div align="center">
 
-### 💻 Languages
+###  Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 
-### 🚀 Frameworks & Libraries
+###  Frameworks & Libraries
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
 
-### 🗄️ Databases
+###  Databases
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
 
-### 🛠️ Tools & Platforms
+###  Tools & Platforms
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
@@ -46,7 +46,7 @@ When I'm not coding, you can find me:
 
 ---
 
-## 📊 GitHub Stats
+##  GitHub Stats
 
 <div align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=SSasindu&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
@@ -62,17 +62,17 @@ When I'm not coding, you can find me:
 
 ---
 
-## 🎯 What I'm Up To
+##  What I'm Up To
 
-- 🔭 Currently working on exciting embedded systems projects
-- 🌱 Always learning new technologies and best practices
-- 👯 Looking to collaborate on innovative full-stack applications
-- 💬 Ask me about React, Node.js, Python, or embedded systems
-- ⚡ Fun fact: I believe the best code is written with a good cup of coffee ☕
+-  Currently working on exciting embedded systems projects
+-  Always learning new technologies and best practices
+-  Looking to collaborate on innovative full-stack applications
+-  Ask me about React, Node.js, Python, or embedded systems
+-  Fun fact: I believe the best code is written with a good cup of coffee ☕
 
 ---
 
-## 💡 Random Dev Quote
+##  Random Dev Quote
 
 <div align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
